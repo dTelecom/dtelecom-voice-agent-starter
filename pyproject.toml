@@ -1,0 +1,14 @@
+[project]
+name = "dtelecom-voice-agent-starter"
+version = "0.1.0"
+description = "A browser voice call with a Python agent on dTelecom Cloud"
+requires-python = ">=3.11"
+dependencies = [
+    "dtelecom-agents[llm]==0.1.2",
+    "dtelecom-server-sdk>=0.1.0,<0.2",
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.35,<1",
+]
+
+[tool.uv]
+package = false

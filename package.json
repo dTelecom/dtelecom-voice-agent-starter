@@ -1,0 +1,7 @@
+{
+  "name": "dtelecom-voice-agent-starter",
+  "private": true,
+  "dependencies": {
+    "@dtelecom/livekit-client": "1.13.1"
+  }
+}

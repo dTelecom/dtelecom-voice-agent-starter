@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0b0c">
+  <title>Voice agent · dTelecom Cloud</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/client.js"></script>
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell topbar">
+      <a class="brand" href="https://cloud.dtelecom.org/" aria-label="dTelecom Cloud">
+        <svg aria-hidden="true" width="26" height="26" viewBox="0 0 36 36" fill="currentColor"><path fill-rule="evenodd" d="M1.66154 16.3333H10.5231C12.0738 16.3333 13.5138 15.6667 14.6215 14.6667C15.6185 13.6667 16.2831 12.2222 16.2831 10.5556V1.66667V0H17.9446H34.3385H36V1.66667V18V19.6667H34.3385H25.4769C23.9262 19.6667 22.4862 20.3333 21.3785 21.3333C20.3815 22.3333 19.7169 23.7778 19.7169 25.4444V34.3333V36H18.0554H1.66154H0V34.4444V18.1111V16.3333H1.66154ZM10.5231 19.7778H3.32308V32.7778H16.2831V25.5556C16.2831 23 17.28 20.7778 18.9415 19.1111C20.6031 17.4444 22.9292 16.4444 25.3662 16.4444H32.5662V3.33333H19.7169V10.5556C19.7169 13.1111 18.72 15.3333 17.0585 17C15.3969 18.7778 13.0708 19.7778 10.5231 19.7778Z"/></svg>
+        dTelecom <span>Cloud</span>
+      </a>
+      <a class="docs" href="https://docs.dtelecom.org/guides/python/#run-a-standalone-or-pipecat-voice-agent">Agent docs <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell">
+    <h1>Voice agent</h1>
+    <p class="intro">Talk to a voice agent on dTelecom Cloud. Speak naturally and interrupt at any time.</p>
+    <div class="workspace">
+      <section class="call-panel" aria-label="Call controls">
+        <div id="signal" data-state="idle" aria-hidden="true"><div id="wave"></div></div>
+        <div class="control-panel">
+          <p class="state"><i aria-hidden="true"></i><span id="status" role="status">Ready to call</span></p>
+          <p id="notice" role="alert"></p>
+          <div class="actions">
+            <button id="start" class="primary" type="button">Start call</button>
+            <button id="mute" type="button" hidden>Mute microphone</button>
+            <button id="end" type="button" hidden>End call</button>
+            <button id="play" type="button" hidden>Enable sound</button>
+          </div>
+        </div>
+      </section>
+      <section class="transcript-panel" aria-labelledby="transcript-heading">
+        <h2 id="transcript-heading">Transcript</h2>
+        <div id="history">
+          <p id="empty">Your conversation will appear here.</p>
+          <p id="spoken-text" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+          <ol id="transcript" aria-label="Conversation transcript"></ol>
+        </div>
+      </section>
+    </div>
+    <div id="audio" hidden></div>
+  </main>
+</body>
+</html>
