@@ -333,15 +333,15 @@ wheels = [
 
 [[package]]
 name = "dtelecom-agents"
-version = "0.1.2"
+version = "0.1.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "dtelecom-rtc" },
     { name = "dtelecom-server-sdk" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ea/70/cd673dec93147ecd5cec925350f3104b0bb9c07de8462262ea0a722367bc/dtelecom_agents-0.1.2.tar.gz", hash = "sha256:063f0a68f1d621c0e11222b62a617b17f1e34b6782e497b9914c245d78e41e2d", size = 28829, upload-time = "2026-11-30T10:56:51.098Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/eb/bc/61a912013b7d18ff7cb13aeb60904df3cd7a3882d373ecd4c04438dbf709/dtelecom_agents-0.1.4.tar.gz", hash = "sha256:f2b009f8c283fc76c29df3a3645983a7fb8e6f97a29ef7c30a36c337850e101c", size = 28832, upload-time = "2026-12-02T11:42:18.66Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a5/7d/8ae2a9596822a06931be53295dbf101f629225faca7800d0f71c512ac32f/dtelecom_agents-0.1.2-py3-none-any.whl", hash = "sha256:faa7fef001253d382b1e74210083b78ab509843249dd6703d95e588e8aa776d3", size = 29105, upload-time = "2026-11-30T10:56:50.116Z" },
+    { url = "https://files.pythonhosted.org/packages/e1/73/2c414128072636f1066c0621a9f52dcc7b0f7d2e4175172c37955433d38f/dtelecom_agents-0.1.4-py3-none-any.whl", hash = "sha256:9a6639f2aed1986921ecd8efd7c9022c4719dddab3f487a4cda76162c30b2f33", size = 29108, upload-time = "2026-12-02T11:42:17.68Z" },
 ]
 
 [package.optional-dependencies]
@@ -351,21 +351,22 @@ llm = [
 
 [[package]]
 name = "dtelecom-rtc"
-version = "0.1.1"
+version = "0.1.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aioice" },
     { name = "aiortc" },
     { name = "av", version = "18.1.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "av", version = "19.0.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "cryptography" },
     { name = "dtelecom-server-sdk" },
     { name = "pyee", version = "13.0.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "pyee", version = "16.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3c/0c/a236e5a16c8023eb019843c1815d668e71d66b216ae0fe384624628bcaaf/dtelecom_rtc-0.1.1.tar.gz", hash = "sha256:754d18e4e7085de96ec40674968f41cb4b80f6f4879d118c5964f91c89246445", size = 28072, upload-time = "2026-11-28T17:41:02.8Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/bb/30/da55cd9820430cafac128cc6b3554bf150a8df5838c74dbdecb327a7d2ea/dtelecom_rtc-0.1.3.tar.gz", hash = "sha256:8eaf317d7c562cb0d005ee58d7dc9e410c9bd807bb5ebc95f6b81c3be44841c0", size = 28207, upload-time = "2026-12-02T11:25:53.629Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/81/47/2ff6faa1b4e531a7648fc1d6781c9a883ffc8f19a9940d782a699d8f9899/dtelecom_rtc-0.1.1-py3-none-any.whl", hash = "sha256:2e33ea11be712180c8c2758c092870d4415e0be5730bc8c2c0c12c5f7a2f43ef", size = 22951, upload-time = "2026-11-28T17:41:01.698Z" },
+    { url = "https://files.pythonhosted.org/packages/3d/12/ab46cd08da1098ea707035650f14729a1315de65d9bc153de5fcf9b585ca/dtelecom_rtc-0.1.3-py3-none-any.whl", hash = "sha256:63e73debc5a60c8fe2dea1f0f768061d1c51f9754337b589d0af9dff3e5f7d4f", size = 23076, upload-time = "2026-12-02T11:25:52.692Z" },
 ]
 
 [[package]]
@@ -398,7 +399,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "dtelecom-agents", extras = ["llm"], specifier = "==0.1.2" },
+    { name = "dtelecom-agents", extras = ["llm"], specifier = "==0.1.4" },
     { name = "dtelecom-server-sdk", specifier = ">=0.1.0,<0.2" },
     { name = "fastapi", specifier = ">=0.115,<1" },
     { name = "uvicorn", specifier = ">=0.35,<1" },
